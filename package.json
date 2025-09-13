@@ -1,0 +1,38 @@
+{
+  "name": "multi-server",
+  "version": "1.0.0",
+  "description": "A Minitiature Multi-Server System",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "nodemon --exec tsx src/server.ts",
+    "dev:watch": "nodemon --watch src --ext ts --exec tsx src/server.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zenithexe/slowify.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/zenithexe/slowify/issues"
+  },
+  "homepage": "https://github.com/zenithexe/slowify#readme",
+  "dependencies": {
+    "@fastify/mongodb": "^9.0.2",
+    "@types/mongoose": "^5.11.96",
+    "fastify": "^5.6.0",
+    "mongoose": "^8.18.1"
+  },
+  "devDependencies": {
+    "@fastify/type-provider-typebox": "^5.2.0",
+    "@types/node": "^24.3.1",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
